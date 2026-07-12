@@ -58,3 +58,7 @@ npx wrangler pages deploy dist --project-name json-tools
 The `wrangler.toml` sets `pages_build_output_dir = "dist"`. The `public/_headers` file sets security headers and immutable caching for hashed assets.
 
 For CI, connect the repo to Cloudflare Pages and set build command `npm run build`, output dir `dist`.
+
+---
+
+Built by [Gabriel Geronimo](https://github.com/sevenmoonlightsteps) - senior full-stack & applied-AI developer. More tools and live demos at [aurealis.ca](https://aurealis.ca).
